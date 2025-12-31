@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subscribe</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #f7f7f7; margin: 0; padding: 0; }
+  .container { max-width: 500px; margin: 50px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+  input { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 5px; margin-top: 10px; }
+  button { width: 100%; padding: 12px; margin-top: 15px; background: #007bff; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 16px; }
+  button:hover { background: #0056b3; }
+  #successMsg { display: none; padding: 10px; background: #daf5d8; color: #27632a; margin-top: 15px; border-radius: 5px; text-align: center; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Subscribe for Updates</h2>
+  <p>Enter your email below and press Subscribe:</p>
+
+  <form action="https://formsubmit.co/h2slayouts@gmail.com" method="POST" id="subscribeForm">
+
+    <!-- Make sure your field has a name -->
+    <input type="email" name="email" placeholder="Your email address" required>
+
+    <!-- Optional: redirect after submit -->
+    <!-- <input type="hidden" name="_next" value="https://yourdomain.com/thankyou.html">  -->
+
+    <button type="submit">Subscribe Now</button>
+  </form>
+
+  <div id="successMsg">🎉 Thank you! Your subscription has been received.</div>
+</div>
+
+<script>
+  document.getElementById("subscribeForm").addEventListener("submit", function() {
+    setTimeout(() => {
+      document.getElementById("successMsg").style.display = "block";
+    }, 500);
+  });
+</script>
+
+</body>
+</html>
